@@ -8,6 +8,6 @@
 - 支持图片OCR文字识别或者PDF文字识别，功能强大
 - 巴士哥出品，必属精品
 
-[下载链接]()
+[下载链接](https://github.com/bashigestudio/MiniOCR/releases)
 
 ![MiniOCR](miniocr.jpg)
